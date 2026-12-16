@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "./dist", // distribution
+    "strict": true,
+    "skipLibCheck": true,
+    "noEmitOnError": true,
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "allowImportingTsExtensions": false,
+    "module": "nodenext",
+    "target": "esnext",
+    "types": ["node"]
+  },
+  "include": ["src"]
+}
